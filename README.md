@@ -1,0 +1,2 @@
+# walliswrite
+prompt and script
